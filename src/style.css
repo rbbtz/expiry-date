@@ -27,4 +27,4 @@
 .bars i { display: block; background: var(--ink); border-radius: clamp(8px, 1.4vw, 24px); }
 .bars .most i { background: var(--rust); }
 @media (max-width: 860px) { .add { grid-template-columns: 1fr 1fr; } .add .btn { grid-column: 1 / -1; } .year { grid-template-columns: minmax(0, 1fr); } .lane { grid-template-columns: minmax(0, 1fr) 44px; } .lane .track { grid-column: 1 / -1; height: 46px; } .lane .pill { min-width: 46px; } .lane .to { grid-column: 1 / -1; } .lane .x { grid-row: 1; grid-column: 2; } .axis .track { grid-column: 1 / -1; height: 26px !important; } }
-@media (max-width: 480px) { .bars > div span { font-size: 12px; } }
+@media (max-width: 480px) { .bars > div span { font-size: 13px; } }
