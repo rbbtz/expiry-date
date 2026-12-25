@@ -1,0 +1,30 @@
+.stage { --ground: var(--pale); --wide: 104%; }
+.add { display: grid; grid-template-columns: 1.4fr 1fr auto; gap: 10px; align-items: end; margin-top: clamp(22px, 2.6vw, 42px); max-width: 900px; }
+.add label { font-weight: 640; display: block; margin-bottom: 6px; }
+.add .btn { min-height: 52px; padding-inline: 30px; }
+.btn:disabled { opacity: 1; background: none; color: var(--moss); border-color: var(--moss); cursor: default; }
+#say { min-height: 1.5em; margin-top: 10px; }
+.lanes { position: relative; margin-top: 12px; }
+.lane { display: grid; grid-template-columns: 190px minmax(0, 1fr) 44px; gap: 6px 18px; align-items: center; padding: 7px 0; }
+.lane h2 { font-size: 21px; line-height: 1.1; letter-spacing: -.02em; font-weight: 680; }
+.lane .track { position: relative; height: 62px; }
+.lane .pill { position: absolute; top: 0; bottom: 0; border-radius: 31px; background: var(--green); color: #fff; display: flex; align-items: center; justify-content: flex-start; padding: 0 22px; font-weight: 640; white-space: nowrap; min-width: 62px; }
+.lane.soon .pill, .lane.over .pill { background: var(--coral); color: var(--ink); }
+.lane.over .pill { background: repeating-linear-gradient(115deg, var(--coral) 0 11px, #f8a591 11px 22px); }
+.lane.open .pill { background: var(--blue); color: var(--ink); }
+.lane .out { position: absolute; top: 50%; translate: 0 -50%; font-weight: 640; white-space: nowrap; padding-left: 12px; }
+.lane .to { grid-column: 2; font-size: 16px; margin-top: -2px; }
+.lane .x { width: 44px; height: 44px; border-radius: 50%; border: 0; background: none; cursor: pointer; font-size: 24px; line-height: 1; }
+.lane .x:hover { background: #fff; }
+.now { position: absolute; top: -5px; bottom: -5px; width: 4px; margin-left: -2px; border-radius: 4px; background: var(--ink); box-shadow: 0 0 0 2px var(--pale); }
+.axis .track { grid-column: 2; height: 26px; }
+.axis span { position: absolute; translate: -50% 0; font-weight: 680; }
+.after { margin-top: 18px; }
+.year { background: var(--blue); display: grid; grid-template-columns: 1fr 1.5fr; gap: 26px clamp(28px, 5vw, 80px); }
+.year p { margin-top: 16px; max-width: 46ch; }
+.bars { display: grid; grid-template-columns: repeat(12, 1fr); gap: clamp(3px, .6vw, 9px); align-items: end; height: clamp(230px, 26vw, 420px); }
+.bars > div { display: flex; flex-direction: column; justify-content: flex-end; height: 100%; text-align: center; font-size: 15px; font-variant-numeric: tabular-nums; }
+.bars i { display: block; background: var(--ink); border-radius: clamp(8px, 1.4vw, 24px); }
+.bars .most i { background: var(--rust); }
+@media (max-width: 860px) { .add { grid-template-columns: 1fr 1fr; } .add .btn { grid-column: 1 / -1; } .year { grid-template-columns: minmax(0, 1fr); } .lane { grid-template-columns: minmax(0, 1fr) 44px; } .lane .track { grid-column: 1 / -1; height: 46px; } .lane .pill { min-width: 46px; } .lane .to { grid-column: 1 / -1; } .lane .x { grid-row: 1; grid-column: 2; } .axis .track { grid-column: 1 / -1; height: 26px !important; } }
+@media (max-width: 480px) { .bars > div span { font-size: 12px; } }
